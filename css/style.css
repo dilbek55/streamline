@@ -1,0 +1,38 @@
+.title {
+font-size: 4rem;
+}
+.box {
+  width: 500px;
+  height: 400px;
+  background-color: brown;
+}
+
+/* Media queries (so`rovlar) */
+/* 1.min-width */
+@media only screen and (max-width: 1024px) {
+  .box {
+    background-color: blueviolet;
+  }
+   .title {
+    font-size: 3rem;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .box {
+    background-color: green;
+  }
+   .title {
+    font-size: 2rem;
+  }
+}
+@media only screen and (max-width: 576px) {
+  .box {
+    background-color: blue;
+  }
+  .title {
+    font-size: 1rem;
+  }
+}
+/* 2.max-width */
+/* 
+

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task</title>
+    <style>
+      /* .box {
+        width: 200px;
+        height: 200px;
+        background-color: black;
+      } */
+      .box {
+        padding: 60px;
+        background-color: yellowgreen;
+        border-radius: 10px;
+        font-size: 20px;
+        border: 1px solid yellowgreen;
+      }
+      .box:hover {
+        background-color: rgb(46, 44, 11);
+        transition: all 1s;
+      }
+
+      @media only screen and (max-width: 1024px) {
+        .box {
+          padding: 40px;
+          background-color: blue;
+          border-radius: 10px;
+          border: 1px solid blue;
+          font-size: 18px;
+        }
+        .box:hover {
+          background-color: white;
+          transition: all 1s;
+        }
+      }
+      @media only screen and (max-width: 768px) {
+        .box {
+          padding: 30px;
+          background-color: brown;
+          font-size: 16px;
+        }
+      }
+      @media only screen and (max-width: 576px) {
+        .box {
+          padding: 10px;
+          background-color: red;
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <button class="box">Button</button>
+  </body>
+</html>

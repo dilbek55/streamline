@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: all 0.3s ease-in-out;
+}
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+.section__btn {
+  background-color: #10b981;
+  color: #fff;
+  padding: 8px 16px;
+  border: 1px solid #10b981;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.section__btn:hover {
+  background-color: #08704c;
+}
+.hero {
+  padding-top: 80px;
+}
+.hero__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.hero__left {
+  margin: 0 20px;
+}
+.hero__title {
+  font-size: 56px;
+}
+.hero__btn1 {
+  border-radius: 6px;
+  background-color: #10b981;
+  border-color: #10b981;
+  font-size: 20px;
+  color: white;
+  padding: 8px 16px;
+}
+.hero__btn2 {
+  border-radius: 6px;
+  border-color: white;
+  background-color: white;
+  color: #64748b;
+  flex: 1;
+  font-size: 33px;
+}
+.hero__description {
+  color: #64748b;
+  font-size: 20px;
+}
+.btn {
+  flex: 1;
+  margin: 16px 0 0;
+}
+/* Header section styles */
+.header {
+  padding: 8px 0;
+  margin: 12px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+.header__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header__middle--href {
+  text-decoration: none;
+  font-size: 14px;
+  color: #020817;
+  font-weight: 700;
+  margin: 0 10px;
+}
+.header__middle--href:hover {
+  color: #10b981;
+}
+.header__span {
+  font-size: 20px;
+  font-weight: 900;
+  margin-left: 0 5px;
+}
+.header__icon {
+  color: #10b981;
+}
+.header__right--btn {
+  font-size: 20px;
+  background-color: #10b981;
+  color: #fff;
+}
+
+/* Header section styles */
+
+/* Feature section styles */
+.feature {
+  padding: 80px;
+  background-color: #f1f5f9;
+}
+.feature__wrapper {
+  padding-top: 50px;
+  text-align: center;
+}
+.feature__text {
+  color: #047857;
+  background-color: #d1fae5;
+}
+.feature__title {
+  padding: 8px;
+}
+.feature__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.feature__card {
+  padding: 30px;
+}
+.feature__card--title {
+  padding: 9px;
+}
+.feature__span {
+  color: #10b981;
+}
+/* Features section styles */

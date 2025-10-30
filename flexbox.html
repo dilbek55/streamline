@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Flexbox</title>
+    <style>
+      .flex-container {
+        display: flex;
+        padding: 20px;
+        background-color: #025955;
+        border-radius: 10px;
+        justify-content: space-around;
+      }
+      .flex-item {
+        padding: 60px 15px;
+        background-color: #fde8cd;
+        font-weight: bold;
+        margin: 10px;
+        border-radius: 10px;
+      }
+      .order-minus-5 {
+        order: -5;
+      }
+      .order-0 {
+        order: 0;
+      }
+      .order-4 {
+        order: 4;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="flex-container">
+      <div class="flex-item order-4">Flex item 1</div>
+      <div class="flex-item order-0">Flex item 2</div>
+      <div class="flex-item order-minus-5">Flex item 3</div>
+    </div>
+  </body>
+</html>
